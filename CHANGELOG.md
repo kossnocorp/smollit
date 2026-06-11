@@ -14,6 +14,8 @@ This change log follows the format documented in [Keep a CHANGELOG].
 
 - Added `md` function that trims and levels indentation like `txt` but preserves Markdown structural Markdown line breaks.
 
+- Added `mds` function that filters out non-string and falsy values, trims, normalizes, and joins strings as Markdown blocks.
+
 ## v0.2.0 - 2026-04-24
 
 ### Added

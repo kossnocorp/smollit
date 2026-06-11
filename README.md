@@ -142,6 +142,42 @@ function markdown() {
 }
 ```
 
+### `mds`
+
+The `mds` function normalizes multiple Markdown block inputs with `md` and joins them with a blank line.
+
+```ts
+import { mds } from "smollit";
+// Also available as a module:
+// import { mds } from "smollit/mds";
+
+function markdownBlocks() {
+  console.log(mds("- Hello\n- World", "Second block"));
+  //=> "- Hello\n- World\n\nSecond block"
+}
+```
+
+It also filters out non-string, falsy values, and empty strings:
+
+```ts
+function markdownBlocks() {
+  console.log(
+    mds(
+      "- Hello\n- World",
+      "    ",
+      "",
+      null,
+      undefined,
+      false,
+      1,
+      2n,
+      "Second block",
+    ),
+  );
+  //=> "- Hello\n- World\n\nSecond block"
+}
+```
+
 ## Changelog
 
 See [the changelog](./CHANGELOG.md).

@@ -25,6 +25,7 @@
     ".": "./src/index.ts",
     "./lit": "./src/lit/index.ts",
     "./md": "./src/md/index.ts",
+    "./mds": "./src/mds/index.ts",
     "./txt": "./src/txt/index.ts",
     "./txts": "./src/txts/index.ts",
     "./utils": "./src/utils/index.ts",
@@ -60,6 +61,16 @@
         "import": {
           "types": "./md/index.d.ts",
           "default": "./md/index.js"
+        }
+      },
+      "./mds": {
+        "require": {
+          "types": "./mds/index.d.cts",
+          "default": "./mds/index.cjs"
+        },
+        "import": {
+          "types": "./mds/index.d.ts",
+          "default": "./mds/index.js"
         }
       },
       "./txt": {
