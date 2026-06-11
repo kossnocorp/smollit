@@ -121,6 +121,27 @@ function paragraphs() {
 }
 ```
 
+### `md`
+
+The `md` function trims and levels indentation like `txt`, and joins wrapped prose lines. Unlike `txt`, it preserves line breaks that are meaningful in Markdown, such as lists, headings, blockquotes, code blocks, etc.
+
+```ts
+import { md } from "smollit";
+// Also available as a module:
+// import { md } from "smollit/md";
+
+function markdown() {
+  console.log(md`
+    One must still have chaos in oneself to be able to give birth to a dancing
+    star.
+
+    - Hello
+    - World
+  `);
+  //=> "One must still have chaos in oneself to be able to give birth to a dancing star.\n\n- Hello\n- World"
+}
+```
+
 ## Changelog
 
 See [the changelog](./CHANGELOG.md).
